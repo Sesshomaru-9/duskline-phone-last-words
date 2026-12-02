@@ -19,7 +19,9 @@ charger joke.
 `main.py` (Python 3.13, standard library only) writes the line to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` and nothing else. It validates the text
 first — 1–200 characters, a single line, no CR, not only whitespace — and
-exits 0 if the output directory is unset or unwritable.
+exits 0 if the output directory is unset or unwritable. Revised once
+in-session: validation now runs up front, before any filesystem work,
+and the write path is a single helper.
 
 ## Run it
 
